@@ -1,0 +1,12 @@
+# Keep private production materials outside this public repository
+.env
+.env.*
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+*.log
+private/
+projects/
+.DS_Store
