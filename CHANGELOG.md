@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 — 2026-12-25
+
+- Added clean-chat protocol 38: routine setup, retrieval, file management and validation stay out of assistant-authored chat; creative decisions, necessary approvals, meaningful outcomes and blockers stay visible.
+- Replaced the verbose bootstrap readiness report with a concise verified readiness confirmation and I01; checkpoint closure uses a brief verified memory-save confirmation. Detailed evidence remains accessible on request.
+- Updated Master Brief, directing and memory standards, onboarding guides and consolidated starter. Completion-only memory, 23 checkpoints, 14 modules, templates, approval gates and CC BY 4.0 remain unchanged. Built-in tool activity may remain visible; no guarantee of hidden tool activity or measured speed improvement.
+
 ## 1.4.0 — 2026-12-25
 
 - Completion-only checkpoint memory: no routine draft journals, memory-index/inbox/tracker writes or repeated file retrieval while a checkpoint is being discussed.

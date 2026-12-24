@@ -1,4 +1,4 @@
-# Start a production session — v1.4.0
+# Start a production session — v1.5.0
 
 Create a new Project and paste the repository link plus the initialization command in [README](README.md). The AI follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the version and actual core-document access, and prepares the smallest necessary project/source record, supported private persistence method; no initial blank memory files. Use [ANIME_BIBLE_STARTER.md](ANIME_BIBLE_STARTER.md) only if link retrieval is blocked; no need to load both. If persistence or file access is unavailable, state the limitation.
 
@@ -9,3 +9,5 @@ At I03 select actual video provider/model, image-generator method and known exte
 Use the default economical model and escalate only for a specific task requiring more capability; return to default when resolved. Follow [35](bible/35_HYBRID_AI_MODEL_ROUTING.md). The Bible is guidance, not an executable integration or substitute for permissions, rights, actual tools, current pricing or approval.
 
 Only after actual closure and approval of each I01–I23 checkpoint, save one consolidated detailed Markdown journal and update the active-revision [memory index](templates/checkpoints/PROJECT_MEMORY_INDEX.md), following [protocol 36](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md). During discussion use chat only: zero routine memory writes or repeated file reads. At next checkpoint entry retrieve or reuse the necessary prior approved records once. If project persistence is unavailable, provide the Markdown privately as a file or complete copyable text and verify access; never claim a file was saved when it was not. Filled journal files remain private.
+
+Follow [protocol 38](bible/38_CLEAN_CHAT_AND_BACKGROUND_TASK_PROTOCOL.md): keep routine setup and file operations in the background, and chat focused on directing. Confirm actual readiness or blockers briefly, and after verified checkpoint closure say “I01 complete — memory saved” (or report the actual limitation). Required approvals, meaningful outcomes, and consequential issues remain visible.

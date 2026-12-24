@@ -1,11 +1,11 @@
 # Production Tracker
 Version: 1.7 | Owner: Director | Status: framework established
 
-TEMPLATE for each separate production. Blank fields and BLOCKED statuses below describe a new unstarted project, not the status of any existing work. Set actual project, approved scope, billing and status from verified records; never overwrite historical approvals or count prior media as missing. Master v2.8 / directing v2.2 / M01–M14. Default interaction is Collaborative Co-Director Mode; I01–I23 meaningful developments each receive two-way review, proposals, critique/debate and the user decision. A setup review alone never authorizes paid work.
+TEMPLATE for each separate production. Blank fields and BLOCKED statuses below describe a new unstarted project, not the status of any existing work. Set actual project, approved scope, billing and status from verified records; never overwrite historical approvals or count prior media as missing. Master v2.9 / directing v2.2 / M01–M14. Default interaction is Collaborative Co-Director Mode; I01–I23 meaningful developments each receive two-way review, proposals, critique/debate and the user decision. A setup review alone never authorizes paid work.
 
 | Task ID | Owner | Task | Depends on | Status | Output / version | Gate |
 |---|---|---|---|---|---|---|
-| TASK-000 | Director | Set up operating framework | none | COMPLETE | Master brief v2.8, directing v2.2, modules M01–M14 | none |
+| TASK-000 | Director | Set up operating framework | none | COMPLETE | Master brief v2.9, directing v2.2, modules M01–M14 | none |
 | TASK-001 | Story / Director | Develop original premise and story beats; propose editable selected-provider configuration | User concept | BLOCKED | 01 Story Bible / project configuration revision and user decisions | G0 |
 | TASK-002 | Story | Timed pilot script | G0 | BLOCKED | 02 Episode Script | G1 |
 | TASK-003A | Director | Paid art scope / quote or verify approved existing assets | G1 | BLOCKED | M06/M07; G2a approval or no-spend record | G2a |
@@ -34,7 +34,7 @@ TEMPLATE for each separate production. Blank fields and BLOCKED statuses below d
 Show the proposed configuration at I03 and review compatible art costs at I10 and actual art at I11. Confirm scene settings and full directed prompts with the user at I18; show exact live costs and ask scoped spend approval at I19. A reviewed configuration and priced plan are not approved generation. Do not skip creative reviews or merge them without clear user direction. At each applicable checkpoint provide proposal/options, recommendation with critique and trade-offs, debate feedback, decision and revision. Do not repeat unchanged decisions or interrupt solely for routine housekeeping. Wait for user decision or explicit delegation before locking each dependent development. Status updates are not review approval. For simulations keep all jobs unsubmitted.
 
 ## Collaborative development decision register
-Use I01–I23 from Master Brief v2.8. Record one row per development (or per scene/asset as relevant). Start all new rows awaiting actual review; never treat illustrative choices as approved. Allow explicit grouped/delegated reviews only by user direction.
+Use I01–I23 from Master Brief v2.9. Record one row per development (or per scene/asset as relevant). Start all new rows awaiting actual review; never treat illustrative choices as approved. Allow explicit grouped/delegated reviews only by user direction.
 | Checkpoint / scene / version | Development & options | Recommendation / weaknesses / trade-offs | User feedback / debate outcome | Decision (awaiting / revise / approve / delegate / N/A) | Approved revision / dependencies / next interaction |
 |---|---|---|---|---|---|
 | | | | | | |
