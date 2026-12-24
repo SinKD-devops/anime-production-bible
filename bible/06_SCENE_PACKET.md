@@ -1,7 +1,7 @@
 # Scene Packet — Handoff & Generation Template
 Version: 0.7 | Owner: Production; reviewed by Story & Art | Status: TEMPLATE
 
-Duplicate per scene. Each packet is self-contained and versioned. Use 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.9 and M01–M14 for creative acceptance. Mark non-applicable fields with a rationale, not a fictional pass.
+Duplicate per scene. Each packet is self-contained and versioned. Use 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v2.0 and M01–M14 for creative acceptance. Mark non-applicable fields with a rationale, not a fictional pass.
 
 ## Header
 Packet ID / scene ID:

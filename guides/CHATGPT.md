@@ -7,3 +7,5 @@
 6. Continue the collaborative workflow; approve each substantive decision and cost scope. With no actual video connector, use the assistant's approved prompt/settings packet and return results for review.
 
 Official resources: [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), [GitHub access](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt), [model selection](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), [ChatGPT Images](https://help.openai.com/en/articles/11084440-images-in-chatgpt).
+
+At every completed I01–I23 development, maintain a separate detailed Markdown journal and update the private memory index per [checkpoint memory guide](CHECKPOINT_MEMORY.md). On a new chat or model switch, retrieve current active records before continuing. If the interface cannot write persistent Project sources/Knowledge, return the actual Markdown file or copyable text and guide the user to the minimal supported save action. Do not claim automatic persistence, or upload filled files publicly.

@@ -1,5 +1,5 @@
 # ANIME STUDIO — Directing & Quality Standard
-Version 1.9 | Established 23 December 2026 | Revised 25 December 2026 | Owner: User / Executive Director
+Version 2.0 | Established 23 December 2026 | Revised 25 December 2026 | Owner: User / Executive Director
 Purpose: reusable creative and technical benchmark for every new anime idea, episode, trailer, or revision.
 Scope: based on Higgsfield Anime Studio’s published production workflow and current connected recipes; our creative direction and quality rules supplement 00_MASTER_BRIEF.md and its gate system. They do not replace a project's approved screenplay, Visual Bible, asset registry, continuity log, or authorized budget.
 
@@ -25,8 +25,8 @@ The fourteen production standards integrate core procedure and advanced creative
 | M13 | [Genre & screenwriting](23_GENRE_AND_SCREENWRITING_DIRECTION_LIBRARY.md) | G0/G1/G3/G4 |
 | M14 | [Large-scale action & ensemble staging](24_LARGE_SCALE_ACTION_AND_MULTI_CHARACTER_STAGING.md) | G1/G2/G3/G4 |
 
-## v1.1.0 operating supplements
-Apply [33 Visual Fidelity & Reference Intelligence](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md), [34 Provider & Asset Routing](34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md) and [35 Hybrid AI Model Routing](35_HYBRID_AI_MODEL_ROUTING.md) at the existing checkpoints. Maintain the closest genuinely compliant visual treatment, lock actual authorized references and matching descriptions, confirm the selected video and image routes and safe live integration checks at I03, and use the economical available language model unless a concrete problem justifies escalation. The provider-specific settings below are Higgsfield baseline examples, not general controls for every platform. For alternate providers verify capabilities and preserve these creative/QA standards with an adapted execution packet. QA remains actual-media-only.
+## Operating supplements
+Apply [33 Visual Fidelity & Reference Intelligence](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md), [34 Provider & Asset Routing](34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md) and [35 Hybrid AI Model Routing](35_HYBRID_AI_MODEL_ROUTING.md) at the existing checkpoints. Maintain the closest genuinely compliant visual treatment, lock actual authorized references and matching descriptions, confirm the selected video and image routes and safe live integration checks at I03, and use the economical available language model unless a concrete problem justifies escalation. The provider-specific settings below are Higgsfield baseline examples, not general controls for every platform. For alternate providers verify capabilities and preserve these creative/QA standards with an adapted execution packet. QA remains actual-media-only. Under [protocol 36](36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md), consult the active detailed checkpoint journals before dependent direction, preserve exact decisions in separate Markdown records, and reconcile revisions at storyboard and final masterplan. Never assume a prior decision from memory alone.
 
 ## Higgsfield alignment — primary production framework
 
@@ -84,7 +84,7 @@ Creative defaults below are adjustable with a genre-specific reason and user-app
 
 ## 2. From idea to direction
 
-When the user supplies even a single sentence, start detailed Collaborative Co-Director Mode per Master Brief v2.5 (Collaborative Co-Director standard). Develop each meaningful creative/technical milestone through a two-way review: propose concrete alternatives, recommend the strongest option, explain trade-offs and critique weaknesses, invite debate and revision, then wait for the actual user decision before proceeding to the next dependent development. Mark assumptions and alternatives as drafts, not canon; honor explicit delegation or group review but never infer it. The initial editable selected-provider setup and integration-readiness panel is its own interaction at I03, followed by the complete I04–I23 review sequence. A setup review is not credit authorization.
+When the user supplies even a single sentence, start detailed Collaborative Co-Director Mode per Master Brief v2.6 (Collaborative Co-Director standard). Develop each meaningful creative/technical milestone through a two-way review: propose concrete alternatives, recommend the strongest option, explain trade-offs and critique weaknesses, invite debate and revision, then wait for the actual user decision before proceeding to the next dependent development. Mark assumptions and alternatives as drafts, not canon; honor explicit delegation or group review but never infer it. The initial editable selected-provider setup and integration-readiness panel is its own interaction at I03, followed by the complete I04–I23 review sequence. A setup review is not credit authorization.
 
 | Field | Required decision |
 |---|---|
@@ -98,7 +98,7 @@ When the user supplies even a single sentence, start detailed Collaborative Co-D
 | Constraints | Rights, authorized reference materials, moderation restrictions, model limitations |
 | Budget | Credits, source durations, selected take count, optional assets and post-production |
 
-Deliver in the I01–I23 order in Master Brief v2.5: concept/format → initial provider setup and readiness → world/powers → cast/arc → story beats → screenplay → art direction and asset design/cost/selection → storyboard → choreography/ensemble → camera/animation/acting → VFX/light/environment → continuity → sound → directed prompts/settings → final masterplan and live quote → actual take selection/joins → post-production review → final delivery. Use a concrete proposal, alternatives and trade-offs, constructive debate, explicit user decision and recorded handoff for each applicable development. Once the user has approved the relevant gates, proceed with authorized generation; before new paid work, confirm any uncovered scope or cost.
+Deliver in the I01–I23 order in Master Brief v2.6: concept/format → initial provider setup and readiness → world/powers → cast/arc → story beats → screenplay → art direction and asset design/cost/selection → storyboard → choreography/ensemble → camera/animation/acting → VFX/light/environment → continuity → sound → directed prompts/settings → final masterplan and live quote → actual take selection/joins → post-production review → final delivery. Use a concrete proposal, alternatives and trade-offs, constructive debate, explicit user decision and recorded handoff for each applicable development. Once the user has approved the relevant gates, proceed with authorized generation; before new paid work, confirm any uncovered scope or cost.
 
 ## 3. Narrative structure and pacing benchmark
 

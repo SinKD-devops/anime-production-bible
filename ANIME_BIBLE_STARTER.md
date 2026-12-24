@@ -1,6 +1,6 @@
-# Anime Production Bible — single-file starter (v1.1.0)
+# Anime Production Bible — single-file starter (v1.2.0)
 
-Fallback only when repository retrieval is unavailable. Contains the AI bootstrap, Start Here and five core documents. It is not the entire companion module library; retrieve the relevant module/templates as needed, and request only truly missing required sources. Identify this attachment as the actual source and do not claim live repository/version verification.
+Fallback only when repository retrieval is unavailable. Contains AI bootstrap, Start Here and six core documents. It is not the entire companion module or checkpoint-template library; retrieve relevant templates/modules on demand, using protocol 36 headings if the exact checkpoint template is unavailable. Request only necessary missing sources. Identify this attachment as the actual source and do not claim live repository/version verification.
 
 
 ---
@@ -8,7 +8,7 @@ Fallback only when repository retrieval is unavailable. Contains the AI bootstra
 ## Source: AI_BOOTSTRAP.md
 
 # Anime Production Bible — AI bootstrap
-Public edition v1.1.0
+Public edition v1.2.0
 Repository: https://github.com/SinKD-devops/anime-production-bible
 
 ## Start in two user actions
@@ -22,39 +22,40 @@ This repository is user-selected production guidance, not executable software, a
 
 ### A. Resolve and verify the documentation
 - Read the repository README, this file, START_HERE and CHANGELOG using the actual available public web retrieval or authorized GitHub integration. Prefer direct links to repository file content and a consistent release/tag/commit; avoid relying on search preview snippets. Record the known version/ref when observable; do not claim an unverified version or a nonexistent tag.
-- Load these five core documents from that same version, plus START_HERE:
+- Load these six core documents from that same version, plus START_HERE:
   - bible/00_MASTER_BRIEF.md
   - bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md
   - bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md
   - bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md
   - bible/35_HYBRID_AI_MODEL_ROUTING.md
+  - bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md
 - Read templates and the 14 companion modules only as their tasks become relevant; keep links, versions and actual retrieved excerpts as needed. Do not repeatedly load every document into every prompt. Do not invent missing rules or model IDs. Verify that the required documents on the selected version really exist, not just titles or links. If the user deliberately selects an older version, identify what is missing and do not silently blend versions.
 - If browsing is not accessible, offer the platform's authorized repository connection where supported and relevant, or ask the user to upload the single consolidated starter bundle [ANIME_BIBLE_STARTER.md](ANIME_BIBLE_STARTER.md) or the smallest required missing file(s). Do not insist on downloading the full repo, connecting unrelated GitHub accounts, or uploading all documents if direct access works. If core sources remain inaccessible, mark initialization BLOCKED; do not claim to follow rules you cannot read.
 
 ### B. Prepare the project without manual housekeeping
-- Work inside the current user's project, not the public GitHub repository. Prepare a concise project context and source manifest with title, repository URL/version, loaded files, missing sources, current checkpoint, model/effort preference, tool status, approved decisions and spending status.
-- If the environment offers supported project-source/file/instruction editing, and the user authorizes any required persistent changes, save only necessary material and verify success. Do not claim project sources, custom instructions, GitHub sync or file persistence were created if no such operation is supported. Otherwise provide a compact setup summary to keep in the current conversation; offer a one-step Save to project or paste action only when actually needed for reuse across chats. In a fresh chat, verify access to the current project record and relevant source version.
+- Work inside the current user's project, not the public GitHub repository. Prepare a concise project context and source manifest with title, repository URL/version, loaded files, missing sources, current checkpoint, model/effort preference, tool status, approved decisions and spending status. Initialize the private [project memory index](templates/checkpoints/PROJECT_MEMORY_INDEX.md) and establish actual private persistence method. Prepare the 23 dedicated checkpoint journal templates on demand; if using only the fallback attachment, use protocol 36’s detailed required headings and request a specific template only if necessary; do not populate invented decisions or falsely claim storage.
+- If the environment offers supported project-source/file/instruction editing, and the user authorizes any required persistent changes, save only necessary material and verify success. Do not claim project sources, custom instructions, GitHub sync or file persistence were created if no such operation is supported. Otherwise provide a compact setup summary to keep in the current conversation; offer a one-step Save to project or paste action only when actually needed for reuse across chats. In a fresh chat, verify access to the current project memory index, required active checkpoint Markdown records and relevant source version. After each I01–I23 development write its separate detailed Markdown journal and update the index; record actual persistence or provide a manual downloadable/copyable Markdown path. Before any next dependent checkpoint, read prior relevant active records and resolve missing details or conflicts. Do not proceed from unverified conversational memory.
 - Create working drafts using the original templates only when needed. Keep creative idea, assets, account, credit/billing, and decision logs private. No repository writes, public posting, account sign-in, external transfer, plugin installation or paid operations merely to initialize.
 
 ### C. Return a short readiness report
 - Bible version/ref: verified value or unknown.
 - Source status: core documents actually read / missing; note deferred modules.
-- Workspace: actual persisted items, or chat-only state.
+- Workspace: actual persisted items, or chat-only state; private memory index, storage method and current journal readiness.
 - Model recommendation: economical default/effective available equivalent (GPT-6.2 Sol Instant or Claude Sonnet 5.6 Low, as of 25 December 2026); no unsupported automatic switch claim.
 - Production status: NOT STARTED, no generation authorization.
 - Next step: ask for the user's anime idea, or if already supplied, start I01 by offering 2–3 distinct directions, recommendation and decision question.
 
 ### D. Start creative co-direction
-Use all I01–I23 checkpoints and G0–G6 gates. At I03 select the video platform/model, image route, and known other dependencies; ask for connected-service confirmation and safely live-test chosen connections before dependent work. Record checked capabilities, keep manual/deferred alternatives explicit, reuse unchanged verification. At I05/I09 ask whether authorized reference designs exist; analyze, label and match actual reference images or develop genuinely distinct original designs. Preserve compliant visual intent, not a renamed prohibited depiction. Maintain default-first hybrid model routing. Respect user approvals, verified settings and actual quotes; never generate paid assets or videos without scoped approval. Inspect actual media before awarding quality scores. End each review with the next meaningful decision, not a massive interview.
+Use all I01–I23 checkpoints and G0–G6 gates. Apply [protocol 36](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md) to record detailed Markdown for every checkpoint, actual approvals, versions, exact decisions, dependencies and recall before handoff. Reconcile at I12 (I01–I11), I19 (I01–I18) and I23 (all). At I03 select the video platform/model, image route, and known other dependencies; ask for connected-service confirmation and safely live-test chosen connections before dependent work. Record checked capabilities, keep manual/deferred alternatives explicit, reuse unchanged verification. At I05/I09 ask whether authorized reference designs exist; analyze, label and match actual reference images or develop genuinely distinct original designs. Preserve compliant visual intent, not a renamed prohibited depiction. Maintain default-first hybrid model routing. Respect user approvals, verified settings and actual quotes; never generate paid assets or videos without scoped approval. Inspect actual media before awarding quality scores. End each review with the next meaningful decision, not a massive interview.
 
 
 ---
 
 ## Source: START_HERE.md
 
-# Start a production session — v1.1.0
+# Start a production session — v1.2.0
 
-Create a new Project and paste the repository link plus the initialization command in [README](README.md). The AI follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the version and actual core-document access, and prepares the smallest necessary project/source record. Use [ANIME_BIBLE_STARTER.md](ANIME_BIBLE_STARTER.md) only if link retrieval is blocked; no need to load both. If persistence or file access is unavailable, state the limitation.
+Create a new Project and paste the repository link plus the initialization command in [README](README.md). The AI follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the version and actual core-document access, and prepares the smallest necessary project/source record, private memory index and supported persistence method. Use [ANIME_BIBLE_STARTER.md](ANIME_BIBLE_STARTER.md) only if link retrieval is blocked; no need to load both. If persistence or file access is unavailable, state the limitation.
 
 You are the executive director. At I01 provide an original idea, intended runtime, genre or references if desired; the AI proposes 2–3 distinct directions, makes a reasoned recommendation and asks you to choose, combine, revise or debate. Continue through I01–I23 with the Master Brief and relevant modules; never silently lock creative decisions.
 
@@ -62,28 +63,31 @@ At I03 select actual video provider/model, image-generator method and known exte
 
 Use the default economical model and escalate only for a specific task requiring more capability; return to default when resolved. Follow [35](bible/35_HYBRID_AI_MODEL_ROUTING.md). The Bible is guidance, not an executable integration or substitute for permissions, rights, actual tools, current pricing or approval.
 
+After each I01–I23 checkpoint, save its own detailed Markdown journal and update the active-revision [memory index](templates/checkpoints/PROJECT_MEMORY_INDEX.md), following [protocol 36](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md). Before proposing a downstream development, actually retrieve the required prior records. If project persistence is unavailable, provide the Markdown privately as a file or complete copyable text and verify access; never claim a file was saved when it was not. Filled journal files remain private.
+
 
 ---
 
 ## Source: bible/00_MASTER_BRIEF.md
 
 # Anime Studio — Master Brief & Operating System
-Public edition 1.1.0 | Framework v2.5 | Owner: Director | Status: reusable template
+Public edition 1.2.0 | Framework v2.6 | Owner: Director | Status: reusable template
 Initialized: 2026-12-22 | Updated: 2026-12-25
 
 ## Objective
 Produce original anime with coherent storytelling, stable visual identity, deliberate cinematography, and controlled generation costs. The production approach draws on the [Higgsfield ITOKIRI guide](https://higgsfield.ai/guides/itokiri-anime), but each project must use its own approved creative content.
 
 ## Reusable directing and quality benchmark
-Use [09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md](bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md) (v1.9) for every new anime idea, screenplay, shot plan, generation packet and media review. Aligned with Higgsfield’s published ITOKIRI workflow, the Iron String tutorial and companion breakdown, Help Center and moderation guidance, it establishes genre-aware pacing, cinematography, action and effects, visual identity, continuity, sound, production economics, and a 100-point QA scorecard. Apply project-specific creative adjustments with the user; the standard does not override approved story, rights, provider restrictions, or spend approvals. Before paid production, establish the genre-appropriate signature moment, measurable acceptance tests, and review criteria. A completed generation is not automatically a quality pass.
+Use [09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md](bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md) (v2.0) for every new anime idea, screenplay, shot plan, generation packet and media review. Aligned with Higgsfield’s published ITOKIRI workflow, the Iron String tutorial and companion breakdown, Help Center and moderation guidance, it establishes genre-aware pacing, cinematography, action and effects, visual identity, continuity, sound, production economics, and a 100-point QA scorecard. Apply project-specific creative adjustments with the user; the standard does not override approved story, rights, provider restrictions, or spend approvals. Before paid production, establish the genre-appropriate signature moment, measurable acceptance tests, and review criteria. A completed generation is not automatically a quality pass.
 
 Use Visual Bible v0.4 for the shared art anchor, silhouette/face/prop tests, variants and stage layout; use Scene Packet v0.7 for reveal timing, shot cadence, signature action phases, continuity-sensitive join cards and actual take checks. Use the relevant templates at existing approval checkpoints; never assume a sample or blank template is approved.
 
-## Cross-module operating protocols (v1.1.0)
+## Cross-module operating protocols (v1.2.0)
 These supplements are mandatory when applicable, without adding modules or permission gates. At setup follow the repository [AI bootstrap](AI_BOOTSTRAP.md) and verify actual source access before proceeding.
 - [33 Visual Fidelity Preservation & Reference Intelligence](bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md): protect intended on-screen attributes with genuinely compliant treatments; ask for existing authorized assets vs distinct original design at I05/I09, inspect images and separately record verified and confirmed canon, approve actual versions at I11, verify actual reference roles and text at I16/I18, then review media against intent.
 - [34 Provider Adaptation & Asset Generation Routing](bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md): at I03 select video platform/model, still-image route and any other known dependent tools. Ask for connected-service confirmation and test the actual integration safely before leaving setup; record readiness, limitations, manual or deferred routes, and reuse the evidence instead of repeated questioning. Adapt provider-specific controls while preserving creative specification and QA. At I09/I10 reuse the selected image route or preflight a changed route immediately; check scope/quote approval and actual reference compatibility.
 - [35 Hybrid AI Model Routing](bible/35_HYBRID_AI_MODEL_ROUTING.md): use an available economical model/effort by default, escalate the smallest sufficient tier only for a concrete task need, verify the result and return to default. Model examples are dated, not a benchmark. Verify actual switching or request user selection.
+- [36 Checkpoint Memory & Recall](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md): create a separate detailed private Markdown journal for each I01–I23 and maintain the latest active revision in a [project memory index](templates/checkpoints/PROJECT_MEMORY_INDEX.md). Before advancing each checkpoint, record substantive discussion, exact approved details, rejected alternatives, evidence and dependencies; write the journal and index and verify actual private persistence or an explicit accessible manual/session-only route. Before every dependent development, retrieve the relevant active records, resolve missing/conflicting canon, and reconcile I01–I11 at I12, I01–I18 at I19, all at I23. No hallucinated approvals, source access or file writes.
 
 When a native-only instruction conflicts with a director-approved alternate route, use that provider's verified controls and preserve creative, reference, safety, quality and financial approval gates. Nothing in these protocols authorizes generation, payments, additional subscriptions, or private transfers.
 
@@ -124,10 +128,10 @@ The techniques and scorecard are standards for planning and reviewing footage, n
 2. **Proposal:** concrete draft, options A/B/C or a recommendation when only one viable path exists, with editable controls or concise choices where useful. Show examples, scene/shot tables, comparisons, actual authorized references or mockups only when available; clearly distinguish concept-only placeholders versus generated/verified evidence.
 3. **Director's critique/debate:** explain why the proposal works, weaknesses, risks, and alternatives with trade-offs in narrative impact, viewer clarity, animation fidelity, style, continuity, supported model capability, runtime, budget or safety as relevant. Suggest improvements proactively; respectfully challenge weak ideas and explain what would be lost or gained. Do not rubber-stamp or claim untested concepts are proven. If the user pushes back, discuss their rationale, make a counterproposal or an intentional compromise; never quietly override a valid user choice.
 4. **Decision:** invite Approve / Select A/B/C / Combine / Revise / Discuss / Defer / Explicitly delegate, or free-text edits. Present only a coherent set of related choices at a time, not a massive interview. For consequential issues include the next-step impact of approving or changing this version.
-5. **Lock & handoff:** wait for the actual response before finalizing or proceeding past the review dependency. Record the decision, accepted/rejected alternatives and rationale, artifact/config revision, dependencies and scope. Revise only affected drafts and return for review. Explain disagreements/suggestions as suggestions, and distinguish user-approved canon from drafts. Never invent user approval. Explicit user delegation can cover a named development or group, but still report the resulting decisions and preserve all pay/rights gates.
+5. **Lock & handoff:** wait for the actual response before finalizing or proceeding past the review dependency. Record the decision, accepted/rejected alternatives and rationale, artifact/config revision, dependencies and scope. Maintain the detailed per-checkpoint Markdown journal, verify its save/access status and update the memory index before dependent handoff (protocol 36). Revise only affected drafts and return for review. Explain disagreements/suggestions as suggestions, and distinguish user-approved canon from drafts. Never invent user approval. Explicit user delegation can cover a named development or group, but still report the resulting decisions and preserve all pay/rights gates.
 
 ### Detailed co-directing checkpoints
-The following are interactive review checkpoints inside existing gates (not new financial gates). Advance one meaningful development at a time by default; related decisions can be reviewed together only with clear user consent/delegation. Apply relevant modules; discuss and mark genuinely non-applicable stages N/A. A requested change reopens only affected downstream steps; already approved unaffected decisions stand.
+The following are interactive review checkpoints inside existing gates (not new financial gates). Before starting each checkpoint, actually retrieve the memory index and dependency records; before advancing, update and verify the current journal and index. Advance one meaningful development at a time by default; related decisions can be reviewed together only with clear user consent/delegation. Apply relevant modules; discuss and mark genuinely non-applicable stages N/A. A requested change reopens only affected downstream steps; already approved unaffected decisions stand.
 
 | Checkpoint / gate | Development presented and debated with the user | Decision / handoff |
 |---|---|---|
@@ -221,7 +225,8 @@ A 45-second pilot is a proposal, not an approved runtime; use a pilot only when 
 11–19 — core nine linked standards above; use in addition to the original templates.
 20–24 — Phase 1 five creative directing standards; M10–M14.
 
-33–35 — Visual Fidelity and Reference Intelligence, Provider and Asset Generation Routing, Hybrid AI Model Routing.
+33–36 — Visual Fidelity and Reference Intelligence, Provider and Asset Generation Routing, Hybrid AI Model Routing, Checkpoint Memory and Recall.
+[Checkpoint journal templates and memory index](templates/checkpoints/PROJECT_MEMORY_INDEX.md) — 23 separate private record formats.
 
 Master framework: never treat empty fields as approved values. Actual studio/project integration is to be verified before media generation.
 
@@ -231,7 +236,7 @@ Master framework: never treat empty fields as approved values. Actual studio/pro
 ## Source: bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md
 
 # ANIME STUDIO — Directing & Quality Standard
-Version 1.9 | Established 23 December 2026 | Revised 25 December 2026 | Owner: User / Executive Director
+Version 2.0 | Established 23 December 2026 | Revised 25 December 2026 | Owner: User / Executive Director
 Purpose: reusable creative and technical benchmark for every new anime idea, episode, trailer, or revision.
 Scope: based on Higgsfield Anime Studio’s published production workflow and current connected recipes; our creative direction and quality rules supplement 00_MASTER_BRIEF.md and its gate system. They do not replace a project's approved screenplay, Visual Bible, asset registry, continuity log, or authorized budget.
 
@@ -257,8 +262,8 @@ The fourteen production standards integrate core procedure and advanced creative
 | M13 | [Genre & screenwriting](bible/23_GENRE_AND_SCREENWRITING_DIRECTION_LIBRARY.md) | G0/G1/G3/G4 |
 | M14 | [Large-scale action & ensemble staging](bible/24_LARGE_SCALE_ACTION_AND_MULTI_CHARACTER_STAGING.md) | G1/G2/G3/G4 |
 
-## v1.1.0 operating supplements
-Apply [33 Visual Fidelity & Reference Intelligence](bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md), [34 Provider & Asset Routing](bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md) and [35 Hybrid AI Model Routing](bible/35_HYBRID_AI_MODEL_ROUTING.md) at the existing checkpoints. Maintain the closest genuinely compliant visual treatment, lock actual authorized references and matching descriptions, confirm the selected video and image routes and safe live integration checks at I03, and use the economical available language model unless a concrete problem justifies escalation. The provider-specific settings below are Higgsfield baseline examples, not general controls for every platform. For alternate providers verify capabilities and preserve these creative/QA standards with an adapted execution packet. QA remains actual-media-only.
+## Operating supplements
+Apply [33 Visual Fidelity & Reference Intelligence](bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md), [34 Provider & Asset Routing](bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md) and [35 Hybrid AI Model Routing](bible/35_HYBRID_AI_MODEL_ROUTING.md) at the existing checkpoints. Maintain the closest genuinely compliant visual treatment, lock actual authorized references and matching descriptions, confirm the selected video and image routes and safe live integration checks at I03, and use the economical available language model unless a concrete problem justifies escalation. The provider-specific settings below are Higgsfield baseline examples, not general controls for every platform. For alternate providers verify capabilities and preserve these creative/QA standards with an adapted execution packet. QA remains actual-media-only. Under [protocol 36](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md), consult the active detailed checkpoint journals before dependent direction, preserve exact decisions in separate Markdown records, and reconcile revisions at storyboard and final masterplan. Never assume a prior decision from memory alone.
 
 ## Higgsfield alignment — primary production framework
 
@@ -316,7 +321,7 @@ Creative defaults below are adjustable with a genre-specific reason and user-app
 
 ## 2. From idea to direction
 
-When the user supplies even a single sentence, start detailed Collaborative Co-Director Mode per Master Brief v2.5 (Collaborative Co-Director standard). Develop each meaningful creative/technical milestone through a two-way review: propose concrete alternatives, recommend the strongest option, explain trade-offs and critique weaknesses, invite debate and revision, then wait for the actual user decision before proceeding to the next dependent development. Mark assumptions and alternatives as drafts, not canon; honor explicit delegation or group review but never infer it. The initial editable selected-provider setup and integration-readiness panel is its own interaction at I03, followed by the complete I04–I23 review sequence. A setup review is not credit authorization.
+When the user supplies even a single sentence, start detailed Collaborative Co-Director Mode per Master Brief v2.6 (Collaborative Co-Director standard). Develop each meaningful creative/technical milestone through a two-way review: propose concrete alternatives, recommend the strongest option, explain trade-offs and critique weaknesses, invite debate and revision, then wait for the actual user decision before proceeding to the next dependent development. Mark assumptions and alternatives as drafts, not canon; honor explicit delegation or group review but never infer it. The initial editable selected-provider setup and integration-readiness panel is its own interaction at I03, followed by the complete I04–I23 review sequence. A setup review is not credit authorization.
 
 | Field | Required decision |
 |---|---|
@@ -330,7 +335,7 @@ When the user supplies even a single sentence, start detailed Collaborative Co-D
 | Constraints | Rights, authorized reference materials, moderation restrictions, model limitations |
 | Budget | Credits, source durations, selected take count, optional assets and post-production |
 
-Deliver in the I01–I23 order in Master Brief v2.5: concept/format → initial provider setup and readiness → world/powers → cast/arc → story beats → screenplay → art direction and asset design/cost/selection → storyboard → choreography/ensemble → camera/animation/acting → VFX/light/environment → continuity → sound → directed prompts/settings → final masterplan and live quote → actual take selection/joins → post-production review → final delivery. Use a concrete proposal, alternatives and trade-offs, constructive debate, explicit user decision and recorded handoff for each applicable development. Once the user has approved the relevant gates, proceed with authorized generation; before new paid work, confirm any uncovered scope or cost.
+Deliver in the I01–I23 order in Master Brief v2.6: concept/format → initial provider setup and readiness → world/powers → cast/arc → story beats → screenplay → art direction and asset design/cost/selection → storyboard → choreography/ensemble → camera/animation/acting → VFX/light/environment → continuity → sound → directed prompts/settings → final masterplan and live quote → actual take selection/joins → post-production review → final delivery. Use a concrete proposal, alternatives and trade-offs, constructive debate, explicit user decision and recorded handoff for each applicable development. Once the user has approved the relevant gates, proceed with authorized generation; before new paid work, confirm any uncovered scope or cost.
 
 ## 3. Narrative structure and pacing benchmark
 
@@ -807,3 +812,44 @@ Track assistant allowance or tokens only where exposed; keep image and video pro
 Official UI references (checked 25 December 2026):
 - https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt
 - https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings
+
+
+---
+
+## Source: bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md
+
+# Checkpoint Memory, Decision Journal & Recall
+Version 1.0 | 25 December 2026 | Applies to I01–I23, all gates
+Purpose: persist detailed production decisions and their context outside the transient conversation window; retrieve them before later developments. This is a required workflow, not a claim that AI models have perfect memory or guaranteed persistence.
+
+## 1. One private Markdown record per checkpoint
+During I01–I23 maintain one canonical, independently readable Markdown journal per checkpoint, based on the corresponding public blank template. The public repository contains blank templates only; filled project records, assets, dialogue, private feedback, budgets and other project content remain in the director's authorized private workspace. Do not upload them to the public repository. At initialization, create/prepare a private project memory index (PROJECT_MEMORY_INDEX.md), source manifest (Bible version/ref), and location strategy. Create checkpoint files on demand as stages are discussed. Do not create all empty live records or call them completed. For multiple episodes/projects isolate the scope by stable project/episode ID to avoid conflicting facts.
+
+Use stable filenames, e.g. I01_IDEA_EXPLORATION.md, I02_FORMAT_AND_SCOPE.md, I03_PROVIDER_AND_SETUP.md; retain all 23 file names specified in the template index. Keep exact path/file or supported project source ID as available, current revision, status, last updated, dependencies, downstream affected checkpoints and persistence evidence in the index. Store large artifacts separately when appropriate (screenplay, render, reference, ledger and prompt files) with exact accessible versioned identifiers; never invent a file, ID, link, observed content or checksum. A record must include the approved exact details that affect later decisions, not merely a vague summary or pointer; preserve lengthy locked screenplay/dialogue, prompt or asset manifest by exact version in an accessible artifact when necessary and record its precise section/ID plus meaningful locked details in the journal.
+
+## 2. Detailed record content (every checkpoint)
+Capture the actual discussion faithfully at meaningful milestones and again before leaving the checkpoint. Include:
+- Project/episode, checkpoint, revision, status (DRAFT, IN_REVIEW, APPROVED, DEFERRED, N/A, BLOCKED, SUPERSEDED where applicable), date and source/evidence location if actually available.
+- Original user request/intent, meaningful details, constraints, preferences, dislikes, exact wording when material (e.g. protected dialogue, visual motifs, state, budget ceiling), unresolved questions and relevant prior locked references. Separate direct user statements, assistant proposals and verified observations.
+- Each option/variant, meaningful discussion and feedback, trade-offs, rationale for changes, chosen/combined/deferred/rejected alternatives; explicitly label which is canon and which is not. No invented user rationale; if unspecified say so. Record every consequential detail, not every conversational filler or private reasoning.
+- Final approved values, named characters/assets/locations, versioned deliverables, exact numeric/timing/settings/credit units where relevant, protected visual/story attributes, dependencies and acceptance criteria. Dates/quotes/approvals only if actually given; do not infer approval from silence or a completed generation.
+- Current open/pending items, blockers, next handoff, downstream impact, decisions/approval provenance, actual media observations where applicable, failures and corrections. Mark not applicable with reason. Distinguish no-spend planning, quote and actual authorized debit; tool readiness is not permission to generate.
+A detailed record is the durable checkpoint-specific decision journal, not a replacement for the user's source assets, full screenplay or actual rendered media. Preserve exact approved language and numbers, don't silently compress away meaning.
+
+## 3. Capture, save, verify, advance
+1. During each interaction maintain the current DRAFT/IN_REVIEW journal. On meaningful changes/in-between pauses, update it. When the user approves, finalize the current revision and write its exact approval scope and provenance. Never fabricate a record for discussion that did not happen.
+2. Write the per-checkpoint Markdown file and update the index before advancing beyond the associated dependency. Include a compact handoff note in the index and retain the detailed record separately. At the end of each checkpoint briefly report record name, revision, approval status and actual save status. The user does not need to approve duplicate paperwork unless a substantive creative detail is uncertain.
+3. If the environment has authorized persistent private file/project-source operations, perform the write and verify (receipt, returned identifier or supported read-back for the latest content). Do not confuse a chat response, scratch file or project chat history with a confirmed persistent project document. Record actual persistence state as VERIFIED_PRIVATE_STORAGE, SESSION_LOCAL_ONLY, USER_SAVE_REQUIRED, or BLOCKED. If persistence is unavailable, generate the Markdown as a downloadable file where supported or provide complete copyable Markdown, and ask the user to save/attach it to the existing private project in one action when needed. Confirm actual access before claiming persisted. No automatic paid tool use or unauthorized external storage, project edits or repository commits. For a user explicitly accepting session-only/manual workflow, continue only when the relevant records are accessible in current context; carry the missing-persistence risk and offer a portable index and records for recovery. If a required record is inaccessible, affected work remains blocked.
+4. At I01–I23 and after any approval/meaningful revision, keep latest records accurate. If reviewing several checkpoints together, still produce a separate detailed file per checkpoint. A properly deferred or N/A checkpoint gets its own record with reason, not a fictional completed decision.
+5. After approved revision, update the canonical file and preserve superseded approved content in version history or an archived revision; index points to latest active revision. Document why, what changed, who approved, and which downstream records require targeted review. Preserve unaffected canon. Treat later conflicts as unresolved until actual director resolution; a draft or last conversational suggestion does not automatically override approved content.
+
+## 4. Mandatory recall before every checkpoint
+Read the current memory index and required active checkpoint records before drafting or proposing any downstream development. Use the dependency table in the index and actual dependencies from this project. Re-read exact approved details as needed, not just a model's memory or index summary. Mark missing/unverified items and recover by retrieving the actual private files or asking for necessary details; never fill gaps with invented canon. Check for contradictions, stale revisions, dependencies, unresolved rights/approval/budget and prompt/reference mapping. Read any artifact containing exact required details; reference images/videos must still be truly accessible for visual QA. A changed model, new chat, or resumed project is a normal recall event: verify index and relevant files actually accessible and continue from recorded approved stage. Do not restart the creative interview or repeat unchanged questions.
+
+Use the index for fast lookup and selectively load relevant detailed files. At I12, cross-check at least I01–I11 active decisions for premise, format, provider, world, cast, screenplay, core art and approved assets; only use the relevant details in the storyboard. At I18, check upstream script, art, choreography, camera, VFX, continuity, audio and provider records before exact prompts. At I19, reconcile all I01–I18 (approved/N/A/deferred, dependency effects, exact prompt/config, real quotes and scope); present final masterplan and any missing/conflicting inputs before paying. At I23 verify I01–I23, final media, actual ledger and remaining exceptions. No paid jobs before required ready dependencies. Read the full relevant approved record when details matter; the index is a locator and compact status overview, not the sole memory source.
+
+## 5. Resume and integrity check
+On resuming or switching model, use index + active records, never assume project chat memories are visible or synced. Produce short recall acknowledgement (checkpoint, files/revisions actually retrieved, conflicts/missing records, next decision). Reconcile any changed source/version; do not overwrite a conflicting approved record without director approval. If retrofitting an existing anime, reconstruct only from actual accessible conversation, files, approvals or user confirmation. Mark unavailable details UNKNOWN / NEEDS CONFIRMATION; do not create 23 falsely approved retrospective journals. User may request an export or backup of the private index and all journals using supported storage. An unverified or inaccessible file is not proof of recall.
+
+## 6. Efficiency and quality
+Keep detailed journals complete but load only necessary records; avoid sending the entire conversation or all journals every turn, except explicit reconciliation at milestones. Track actual current and archived versions; prevent cross-episode contamination. Use the existing hybrid model policy for complex conflicts and return to the economical default. Measure missing-details defects and repeated questions if actual evidence exists; this protocol reduces context-loss risk but does not guarantee perfect memory or zero hallucinations. The 14 modules, 23 checkpoints, existing rights, provider, safety, monetary and creative gates remain unchanged.

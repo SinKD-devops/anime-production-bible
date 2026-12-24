@@ -14,7 +14,7 @@ https://github.com/SinKD-devops/anime-production-bible
 Initialize the Anime Production Bible for this project. Follow README and AI_BOOTSTRAP.md, prepare everything before production, and begin the collaborative directing workflow.
 ```
 
-Your AI partner follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the current Bible version and reads the core documents. It prepares the current project context and asks you for your anime idea. No manual repository download or individual file uploads are necessary **if** your assistant can retrieve the public repository and retain relevant context.
+Your AI partner follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the current Bible version and reads the core documents. It prepares the current project and memory index and asks you for your anime idea. No manual repository download or individual file uploads are necessary **if** your assistant can retrieve the public repository and retain relevant context.
 
 If direct access fails, use a supported authorized GitHub connection or upload the single [consolidated starter document](ANIME_BIBLE_STARTER.md). If Projects are unavailable, use a normal chat with the same prompt. Actual access and project-source persistence depend on the assistant and plan; never assume a pasted link automatically imports or syncs files.
 
@@ -22,6 +22,7 @@ If direct access fails, use a supported authorized GitHub connection or upload t
 - [Claude guide](guides/CLAUDE.md)
 - [Model and usage guide](guides/MODEL_AND_USAGE_GUIDE.md)
 - [Provider adaptation and integration readiness](guides/PROVIDER_ADAPTATION.md)
+- [Checkpoint memory guide](guides/CHECKPOINT_MEMORY.md)
 - [Detailed starter prompt](STARTER_PROMPT.md)
 
 ## What is included
@@ -31,6 +32,7 @@ If direct access fails, use a supported authorized GitHub connection or upload t
 - [Visual fidelity and reference intelligence](bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md): protect compliant visual intent, select existing authorized or original designs and bind actual approved references to accurate descriptions.
 - [Provider and asset routing](bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md): select video and image generation tools, perform safe early connection tests, adapt verified settings and reuse readiness records.
 - [Hybrid AI model routing](bible/35_HYBRID_AI_MODEL_ROUTING.md): economical default, task-specific escalation, verification and return to default.
+- [Checkpoint Memory & Recall](bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md): separate detailed Markdown journal and active-revision index for every checkpoint, required retrieval and revision reconciliation. Use [23 checkpoint templates](templates/checkpoints/PROJECT_MEMORY_INDEX.md) in your private project; never publish filled records.
 - [Master Brief](bible/00_MASTER_BRIEF.md), [Directing & Quality Standard](bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md), and [Start Here](START_HERE.md).
 
 Higgsfield Anime Studio is the documented recommended baseline. Earlier footage experiments used direct Kling 4.5; other generators and native performance transfer require actual verification. Language-model recommendations are guidance, not results of a comparative model benchmark. Paid jobs, credit spending, tool permissions and third-party transfers require explicit applicable approval. No subscriptions, API keys, credits, private production assets or account data are included.

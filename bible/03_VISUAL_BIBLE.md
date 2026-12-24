@@ -5,7 +5,7 @@ Creative brief version:
 Visual direction approved by:
 Aspect ratio / resolution / frame-rate intent:
 References (authorized only):
-Directing benchmark: 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.9; M03/M04/M06 core; M10–M12 and M14 advanced creative direction.
+Directing benchmark: 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v2.0; M03/M04/M06 core; M10–M12 and M14 advanced creative direction.
 
 ## Shared art anchor
 Approved lead character / representative anchor asset ID + version:

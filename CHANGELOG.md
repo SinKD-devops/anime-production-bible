@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-25
+
+- Added mandatory checkpoint memory and recall: separate detailed, versioned private Markdown records for I01–I23 and a project memory index.
+- Added 23 checkpoint-specific blank journal templates and one blank index; preserve actual discussion, locked details, revisions, rejected alternatives, dependencies and verified persistence status.
+- Require active record retrieval before downstream work, cross-check I01–I11 at storyboard, I01–I18 before final masterplan, and all checkpoint records at final delivery; handle missing or conflicting facts honestly.
+- Updated onboarding, tracker, directing standards, platform guides and consolidated starter. Filled records stay private. No guarantee of perfect memory or platform persistence. Existing 14 modules, 23 checkpoints and approval gates remain unchanged.
+
 ## 1.1.0 — 2026-12-25
 
 - Link-first project initialization for ChatGPT and Claude; AI bootstrap and compact fallback starter.
