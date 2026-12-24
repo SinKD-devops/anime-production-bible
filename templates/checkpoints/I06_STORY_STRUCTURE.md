@@ -1,12 +1,12 @@
 # I06 — Story structure
-Blank checkpoint journal template | Gate G1 | Bible v1.3.0
-Create the filled version in the director's private project only. Replace placeholders with actual evidence; never treat an empty template as a completed record. See the master index and protocols 36–37. Keep this journal limited to the current checkpoint; do not develop or approve future-stage content.
+Blank checkpoint journal template | Gate G1 | Bible v1.4.0
+Create this filled version ONCE in the director's private project, only after actual checkpoint closure. During discussion keep all deliberation in chat: no routine draft journal, index/inbox/tracker update, or per-reply file retrieval. Consolidate the full available in-scope discussion and final decisions at closure; update index once and verify before next I. Replace placeholders with actual evidence; never treat an empty template as a completed record. See the master index and protocols 36–37. Keep this journal limited to the current checkpoint; do not develop or approve future-stage content.
 
 ## Record identity
 - Project / episode ID:
 - Record filename: I06_STORY_STRUCTURE.md
 - Revision / prior revision / date:
-- Status (DRAFT / IN_REVIEW / APPROVED / DEFERRED / N/A / BLOCKED / SUPERSEDED):
+- Closure status (APPROVED / explicitly closed DEFERRED / N/A / SUPERSEDED historical revision if applicable; no live DRAFT record):
 - Actual save state (VERIFIED_PRIVATE_STORAGE / SESSION_LOCAL_ONLY / USER_SAVE_REQUIRED / BLOCKED), file/source ID or path, verified evidence:
 - Source conversation/decision references if available:
 - Required prior records: I01, I02, I04, I05; add project-specific dependencies.
@@ -64,8 +64,8 @@ Record the in-scope user request, material words/constraints, preferences, prior
 - User approval or delegation scope, source and actual status (no implicit paid authorization):
 - Changes since prior revision and affected downstream checkpoints:
 
-## Save and recall verification
-- Actual Markdown write/export result:
+## Closure-only save and recall verification
+- Actual user closure decision and once-only Markdown write/export result:
 - Active index updated with latest revision and save status:
 - Verified current accessibility or explicit session-only/manual fallback:
 - Affected downstream records updated or flagged for review:

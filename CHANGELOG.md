@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — 2026-12-25
+
+- Completion-only checkpoint memory: no routine draft journals, memory-index/inbox/tracker writes or repeated file retrieval while a checkpoint is being discussed.
+- After the director actually closes a checkpoint, consolidate its substantive discussion in one detailed Markdown journal, update the index once, batch retained deferred notes and verify access before handoff.
+- Retrieve relevant prior approved records once at checkpoint entry and reuse verified context; re-fetch only for actual changes, conflict, access/recovery, or milestone reconciliation.
+- Reopened checkpoints keep the existing approved version unchanged until reapproved; save the new revision once. Actual approved production artifacts, job/charge/safety records, and explicitly requested unrelated exports are unaffected.
+- Updated bootstrap, standards, guides, memory/scope protocols and all 23 journal templates; existing 14 modules, 23 checkpoints, approval gates and license unchanged. Performance improvement is intended, not yet measured.
+
 ## 1.3.0 — 2026-12-25
 
 - Added mandatory checkpoint scope discipline for I01–I23: state the active stage and reserved purpose, filter premature details, redirect gently to the correct owning checkpoint, and focus on the active in-scope decision.

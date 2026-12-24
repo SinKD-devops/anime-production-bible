@@ -1,5 +1,5 @@
 # Project Memory Index — blank private template
-Bible v1.3.0 | Fill only in the director’s private project | Never publish filled project memory.
+Bible v1.4.0 | Fill only in the director’s private project | Never publish filled project memory.
 
 Project / episode ID:
 Bible source/version/ref:
@@ -9,7 +9,7 @@ Optional private deferred ideas inbox locator (unreviewed; never approved canon)
 Last update / current save status:
 Approved generation scope / latest quote / actual spend status (or none):
 
-The index is a locator and compact status record; read the detailed active journal(s) for exact approved decisions. At I12 reconcile I01–I11, I19 I01–I18, I23 all checkpoints. Pending or inaccessible dependencies block affected work.
+Create the first live index at the first actual checkpoint closure, not during initialization. Update once at each subsequent approved closure, not every conversation turn. Retrieve once at stage entry or reuse reliably accessible prior context; repeat only for necessary recovery/change/conflict. The index is a locator and compact status record; read the detailed active journal(s) for exact approved decisions. At I12 reconcile I01–I11, I19 I01–I18, I23 all checkpoints. Pending or inaccessible dependencies block affected work.
 
 | Checkpoint and journal | Required prior records (minimum examples; add actual dependencies) | Active revision | Status / actual save evidence & private locator | Critical locked details / unresolved / affected downstream |
 |---|---|---|---|---|
