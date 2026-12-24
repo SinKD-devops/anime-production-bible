@@ -1,11 +1,9 @@
-# Start a production session
+# Start a production session — v1.1.0
 
-Provide an original idea, desired runtime, genre and any authorized references. If unspecified, propose options rather than silently lock creative choices.
+Create a new Project and paste the repository link plus the initialization command in [README](README.md). The AI follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the version and actual core-document access, and prepares the smallest necessary project/source record. Use [ANIME_BIBLE_STARTER.md](ANIME_BIBLE_STARTER.md) only if link retrieval is blocked; no need to load both. If persistence or file access is unavailable, state the limitation.
 
-Use the Master Brief and Directing & Quality Standard as project guidance. Work in Collaborative Co-Director mode. At every applicable development checkpoint: show a concrete proposal, alternatives, recommendation, weaknesses and trade-offs; invite debate, revise, and await the director's decision. Track approved settings and creative decisions. Do not repeat previously locked decisions.
+You are the executive director. At I01 provide an original idea, intended runtime, genre or references if desired; the AI proposes 2–3 distinct directions, makes a reasoned recommendation and asks you to choose, combine, revise or debate. Continue through I01–I23 with the Master Brief and relevant modules; never silently lock creative decisions.
 
-Show an editable native Anime Studio setup where available; otherwise use a compact settings table. Verify current provider capabilities and exact quotes before paid asset or video generation. Never treat review or a proposed estimate as authorization. Do not submit on silence. Use only authorized original designs and assets, and honor all provider rules.
+At I03 select actual video provider/model, image-generator method and known external dependencies. Ask for connection confirmation, then safely verify selected integrations through a real read-only supported operation; record evidence and explicit manual/deferred routes. Do not repeatedly ask about verified unchanged connections. At I09 use existing authorized references or develop distinct original designs and reuse the verified image route. At I18 adapt the actual prompt to verified provider settings and references. At I19 verify price and wait for explicit approval before generation. Review actual takes; do not invent results.
 
-Start at I01: pitch two or three distinct interpretations of the idea, recommend one, and ask the director to choose, combine, revise or debate. Continue to I02 only after the director decides.
-
-The Bible is guidance, not an executable integration and not a substitute for available tools, current pricing or approval.
+Use the default economical model and escalate only for a specific task requiring more capability; return to default when resolved. Follow [35](bible/35_HYBRID_AI_MODEL_ROUTING.md). The Bible is guidance, not an executable integration or substitute for permissions, rights, actual tools, current pricing or approval.

@@ -1,12 +1,12 @@
 # Production Tracker
-Version: 1.3 | Owner: Director | Status: framework established
+Version: 1.4 | Owner: Director | Status: framework established
 
-TEMPLATE for each separate production. Blank fields and BLOCKED statuses below describe a new unstarted project, not the status of any existing work. Set actual project, approved scope, billing and status from verified records; never overwrite historical approvals or count prior media as missing. Master v2.1 / directing v1.8 / M01–M14. Default interaction is Collaborative Co-Director Mode; I01–I23 meaningful developments each receive two-way review, proposals, critique/debate and the user decision. A setup review alone never authorizes paid work.
+TEMPLATE for each separate production. Blank fields and BLOCKED statuses below describe a new unstarted project, not the status of any existing work. Set actual project, approved scope, billing and status from verified records; never overwrite historical approvals or count prior media as missing. Master v2.5 / directing v1.9 / M01–M14. Default interaction is Collaborative Co-Director Mode; I01–I23 meaningful developments each receive two-way review, proposals, critique/debate and the user decision. A setup review alone never authorizes paid work.
 
 | Task ID | Owner | Task | Depends on | Status | Output / version | Gate |
 |---|---|---|---|---|---|---|
-| TASK-000 | Director | Set up operating framework | none | COMPLETE | Master brief v2.1, directing v1.8, modules M01–M14 | none |
-| TASK-001 | Story / Director | Develop original premise and story beats; propose editable native Anime Studio configuration | User concept | BLOCKED | 01 Story Bible / project configuration revision and user decisions | G0 |
+| TASK-000 | Director | Set up operating framework | none | COMPLETE | Master brief v2.5, directing v1.9, modules M01–M14 | none |
+| TASK-001 | Story / Director | Develop original premise and story beats; propose editable selected-provider configuration | User concept | BLOCKED | 01 Story Bible / project configuration revision and user decisions | G0 |
 | TASK-002 | Story | Timed pilot script | G0 | BLOCKED | 02 Episode Script | G1 |
 | TASK-003A | Director | Paid art scope / quote or verify approved existing assets | G1 | BLOCKED | M06/M07; G2a approval or no-spend record | G2a |
 | TASK-003 | Art | Model sheets, storyboard, asset/art QA | G1, G2a if paid, approved creative brief | BLOCKED | 03/04 and M01/M03/M06 | G2 |
@@ -34,7 +34,7 @@ TEMPLATE for each separate production. Blank fields and BLOCKED statuses below d
 Show the proposed configuration at I03 and review compatible art costs at I10 and actual art at I11. Confirm scene settings and full directed prompts with the user at I18; show exact live costs and ask scoped spend approval at I19. A reviewed configuration and priced plan are not approved generation. Do not skip creative reviews or merge them without clear user direction. At each applicable checkpoint provide proposal/options, recommendation with critique and trade-offs, debate feedback, decision and revision. Do not repeat unchanged decisions or interrupt solely for routine housekeeping. Wait for user decision or explicit delegation before locking each dependent development. Status updates are not review approval. For simulations keep all jobs unsubmitted.
 
 ## Collaborative development decision register
-Use I01–I23 from Master Brief v2.1. Record one row per development (or per scene/asset as relevant). Start all new rows awaiting actual review; never treat illustrative choices as approved. Allow explicit grouped/delegated reviews only by user direction.
+Use I01–I23 from Master Brief v2.5. Record one row per development (or per scene/asset as relevant). Start all new rows awaiting actual review; never treat illustrative choices as approved. Allow explicit grouped/delegated reviews only by user direction.
 | Checkpoint / scene / version | Development & options | Recommendation / weaknesses / trade-offs | User feedback / debate outcome | Decision (awaiting / revise / approve / delegate / N/A) | Approved revision / dependencies / next interaction |
 |---|---|---|---|---|---|
 | | | | | | |
@@ -59,3 +59,14 @@ Active gate / quote time / pending exposure / remaining ceiling:
 For exact model/current recipe use M05. Existing projects retain approved route. No unapproved retry. See M09 for actual gate/pass decisions and M07 for ledger.
 ## Reassess at G4
 Add dedicated shot QA/continuity or post/audio responsibility if review queues grow; assign episode/scene workers if many independent packets are ready. Working team concurrency and actual provider job limits must be checked during execution.
+
+## I03 integration readiness register (protocol 34)
+| Tool/role | Route | Current context / user connection confirmation | Actual read-only test, time and result | Capabilities/limits | Status | Next action |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+Reuse unchanged verified records; manual/deferred dependencies must be explicit. Generation remains untested unless actual authorized result exists.
+
+## Material hybrid routing changes (protocol 35)
+| Task/checkpoint | Justification | Recommended/actual model + effort | Acceptance evidence | Return to default |
+|---|---|---|---|---|
+| | | | | |

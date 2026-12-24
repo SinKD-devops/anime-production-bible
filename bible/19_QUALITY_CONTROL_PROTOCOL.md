@@ -1,6 +1,9 @@
 # M09 — Quality Control & Acceptance Protocol
-Version 1.0 | 23 December 2026 | Studio standard 1.3
+Version 1.1 | 25 December 2026 | Studio standard 1.9
 Owner: Director; Story/Art/Production review roles | Every gate
+
+## New operating checks
+At I03 verify access and connection evidence for selected tools, or explicit manual/deferred dependency; do not count a read-only operation as tested generation. At I11 check actual authorized reference/version and accurate descriptor. At I18 verify real provider-specific inputs and genuine compliant visual changes, plus live quote and scope. At I20/I21 inspect actual outputs against the approved protected attributes and continuity. Apply [33](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md), [34](34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md), [35](35_HYBRID_AI_MODEL_ROUTING.md). Hybrid routing cannot lower quality floors or replace actual observed evidence.
 
 ## Readiness vs media quality
 A screenplay, board, quote, prompt and successful job are different artifacts. Validate G0 concept, G1 script, G2a authorized paid art or no-spend asset route, G2 design, G3 signed production scope/readiness, G4 pilot/take review (pilot generation only if requested/authorized), G5 remaining batch, G6 delivery. A plan may pass readiness; only observed media earns a score. For Full Auto under clear scope combine checkpoints without inventing separate approvals. Respect requested review stops, spend limits and provider restrictions.

@@ -1,32 +1,41 @@
 # Anime Production Bible
-
 **A practical, collaborative framework for creating original AI-assisted anime.**
 
-From a single idea to a finished film: develop the screenplay, lock reusable character designs, direct timed shots, preserve continuity, inspect takes and manage credit spending. Designed for Higgsfield Anime Studio, with principles adaptable to other supported tools.
+Create your own anime from concept to final production: develop your screenplay, design and lock references, direct timed scenes, preserve continuity, evaluate footage and control generation costs.
 
-## Start here
+## Start in two steps
 
-1. Read [the Master Brief](bible/00_MASTER_BRIEF.md): 23 interactive development checkpoints, decision gates and the collaborative co-director method.
-2. Follow [the Directing & Quality Standard](bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md): creative benchmarks and weighted quality review.
-3. Copy the production templates in `bible/01_*` through `bible/08_*` into a separate project folder.
-4. Use the relevant 14 modules linked from the Master Brief.
-5. For an AI-assisted session, paste [START_HERE.md](START_HERE.md), attach or provide access to the Bible files, and give your original idea. Work through one meaningful decision at a time.
+1. Create a new Project in ChatGPT or Claude and give it any name.
+2. Inside that Project, paste this link and short instruction:
+
+```
+https://github.com/SinKD-devops/anime-production-bible
+
+Initialize the Anime Production Bible for this project. Follow README and AI_BOOTSTRAP.md, prepare everything before production, and begin the collaborative directing workflow.
+```
+
+Your AI partner follows [AI_BOOTSTRAP.md](AI_BOOTSTRAP.md), verifies the current Bible version and reads the core documents. It prepares the current project context and asks you for your anime idea. No manual repository download or individual file uploads are necessary **if** your assistant can retrieve the public repository and retain relevant context.
+
+If direct access fails, use a supported authorized GitHub connection or upload the single [consolidated starter document](ANIME_BIBLE_STARTER.md). If Projects are unavailable, use a normal chat with the same prompt. Actual access and project-source persistence depend on the assistant and plan; never assume a pasted link automatically imports or syncs files.
+
+- [ChatGPT guide](guides/CHATGPT.md)
+- [Claude guide](guides/CLAUDE.md)
+- [Model and usage guide](guides/MODEL_AND_USAGE_GUIDE.md)
+- [Provider adaptation and integration readiness](guides/PROVIDER_ADAPTATION.md)
+- [Detailed starter prompt](STARTER_PROMPT.md)
 
 ## What is included
 
-- 23 co-directing checkpoints: options, critique, debate, revision and approval.
-- 14 directing modules: storyboarding, choreography, animation, VFX, prompts, continuity, credit management, editing, QC, cinematography, acting, lighting, screenwriting and ensemble staging.
-- Eight reusable production templates.
-- Actual-output acceptance tests and a 100-point quality scorecard.
+- 23 collaborative directing checkpoints; options, critique, debate, revisions and explicit decisions.
+- 14 core and advanced directing modules, eight reusable production templates and a 100-point quality scorecard.
+- [Visual fidelity and reference intelligence](bible/33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md): protect compliant visual intent, select existing authorized or original designs and bind actual approved references to accurate descriptions.
+- [Provider and asset routing](bible/34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md): select video and image generation tools, perform safe early connection tests, adapt verified settings and reuse readiness records.
+- [Hybrid AI model routing](bible/35_HYBRID_AI_MODEL_ROUTING.md): economical default, task-specific escalation, verification and return to default.
+- [Master Brief](bible/00_MASTER_BRIEF.md), [Directing & Quality Standard](bible/09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md), and [Start Here](START_HERE.md).
 
-No subscriptions, API keys or generation permissions are included. A setup selection is not paid authorization. Check the actual tool's current limits and prices. No private production assets, jobs, billing records or project-specific footage are included.
+Higgsfield Anime Studio is the documented recommended baseline. Earlier footage experiments used direct Kling 4.5; other generators and native performance transfer require actual verification. Language-model recommendations are guidance, not results of a comparative model benchmark. Paid jobs, credit spending, tool permissions and third-party transfers require explicit applicable approval. No subscriptions, API keys, credits, private production assets or account data are included.
 
-This is an independent community framework, not an official Higgsfield product. It is a starting point for creative direction, not a promise of generator performance. See [SOURCES.md](SOURCES.md).
+This is an independent community framework, not an official product of any named provider. See [SOURCES.md](SOURCES.md), [CHANGELOG.md](CHANGELOG.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
-
-The original documentation and templates are published under [CC BY 4.0](LICENSE). Attribute the **Anime Production Bible** project (SinKD-devops), link to the source and license, and indicate modifications. External references and third-party material are not relicensed.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Share original techniques and reproducible, consented examples; never include private assets or credentials.
+Original documentation and templates are published under [CC BY 4.0](LICENSE). Attribute **Anime Production Bible (SinKD-devops)**, link to the source and license, and indicate modifications. External references and third-party material are not relicensed.

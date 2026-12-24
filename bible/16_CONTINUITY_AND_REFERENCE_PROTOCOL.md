@@ -1,6 +1,9 @@
 # M06 — Continuity & Reference Protocol
-Version 1.0 | 23 December 2026 | Studio standard 1.3
+Version 1.1 | 25 December 2026 | Studio standard 1.9
 Owner: Art & Production; Story verifies canon | G2/G3/G4/G6
+
+## Reference intake and tool routing
+Apply [protocol 33](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md): ask for existing authorized references or original design, separate observable details from user-confirmed canon, match locked actual asset versions to descriptions and approved variants, and inspect actual outputs. Apply [protocol 34](34_PROVIDER_AND_ASSET_GENERATION_ROUTING.md): reuse I03 image route and readiness record; preflight newly selected services, verify actual attachment compatibility and use only supported roles.
 
 ## Asset package
 Use shared project Elements/approved assets for same-series characters, locations and props. The lead sheet anchors drawing language; others share it but have distinct grayscale/thumbnail silhouettes. Create only assets that serve planned scenes; quote missing or paid art separately. New identity/state designs are reviewed before dependent video and only changed via version. Required for recurring lead and plot-critical supporting roles, as relevant:

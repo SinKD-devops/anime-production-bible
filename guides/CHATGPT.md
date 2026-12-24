@@ -1,0 +1,9 @@
+# Using the Bible with ChatGPT
+1. Create a Project, give it any name, open a chat inside it and paste the one-line [starter prompt](../STARTER_PROMPT.md).
+2. Let ChatGPT read [AI_BOOTSTRAP](../AI_BOOTSTRAP.md) and verify the core documents via actual public link access or authorized GitHub access. It prepares the project state and begins I01 after a short readiness report.
+3. If ChatGPT cannot read the core sources, offer the supported GitHub connection or attach [the single starter document](../ANIME_BIBLE_STARTER.md). If context must be preserved across chats, save the resulting setup summary to project sources where available. Do not assume the assistant can create persistent project instructions/sources just by prompting.
+4. Start with GPT-6.2 Sol Instant (or current capable economical equivalent). Follow [hybrid model routing](MODEL_AND_USAGE_GUIDE.md). Use a higher effort only for a concrete task, returning to Instant when done.
+5. At I03 select the video provider and image-generation route: ChatGPT Images where available, a preferred compatible connected app/plugin/MCP, or manual. Confirm chosen third-party connections and run the safe evidence-based readiness check before dependent work. Do not assume access or consume generation credits during setup.
+6. Continue the collaborative workflow; approve each substantive decision and cost scope. With no actual video connector, use the assistant's approved prompt/settings packet and return results for review.
+
+Official resources: [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), [GitHub access](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt), [model selection](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), [ChatGPT Images](https://help.openai.com/en/articles/11084440-images-in-chatgpt).

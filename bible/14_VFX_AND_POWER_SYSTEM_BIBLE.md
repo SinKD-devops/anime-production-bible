@@ -1,5 +1,5 @@
 # M04 — VFX & Power System Bible
-Version 1.1 | 23 December 2026 | Studio standard 1.3
+Version 1.1 | 25 December 2026 | Studio standard 1.9
 Owner: Art & Story; Direction verifies | Gates G1/G2/G3/G4
 
 ## Purpose
@@ -48,3 +48,6 @@ Effect reviews: compare neighboring approved reference stills, test color and gr
 - [ ] Actual media confirms power behavior and safety/visual review. No credit spend merely to add spectacle without a scoped approval.
 
 Source: Iron String tutorial 15:55–21:18; Higgsfield live weight, styles, direction recipe (23 Dec 2026). Creative VFX types do not certify moderation approval.
+
+## Visual fidelity preservation
+Use [protocol 33](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md): preserve effects color, trajectory, scale, timing, layering, physical staging and dramatic consequence with genuinely compliant artistic treatments. Record actual differences and user-approved trade-offs. Never relabel prohibited content to evade moderation. Verify actual result.

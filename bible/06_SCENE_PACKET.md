@@ -1,7 +1,7 @@
 # Scene Packet — Handoff & Generation Template
-Version: 0.6 | Owner: Production; reviewed by Story & Art | Status: TEMPLATE
+Version: 0.7 | Owner: Production; reviewed by Story & Art | Status: TEMPLATE
 
-Duplicate per scene. Each packet is self-contained and versioned. Use 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.8 and M01–M14 for creative acceptance. Mark non-applicable fields with a rationale, not a fictional pass.
+Duplicate per scene. Each packet is self-contained and versioned. Use 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.9 and M01–M14 for creative acceptance. Mark non-applicable fields with a rationale, not a fictional pass.
 
 ## Header
 Packet ID / scene ID:
@@ -11,7 +11,7 @@ Approved sheet/asset IDs and versions:
 Continuity state IDs:
 Film time range / intended finished seconds / source duration / exact-tolerance:
 Project configuration ID / approved revision / scene overrides and rationale / approval or in-scope decision:
-Specific route (native default or explicitly approved direct Kling) / model ID / verified aspect, resolution, style, tempo, scene direction, drawing rate, language, palette/reference lock, sound, payment mode:
+Selected verified provider / model route / model ID / verified aspect, resolution, style, tempo, scene direction, drawing rate, language, palette/reference lock, sound, payment mode:
 Storyboard / key-pose preview ID+version, or rationale/accepted exception for complex shot:
 Scene tier (hero/core/support), complexity (low/medium/high):
 Modules involved / protected hero dimensions and acceptance tests:
@@ -23,6 +23,11 @@ Setup review or approval state (proposed / reviewed / scoped spend authorized); 
 Live quote / payment entitlements / cumulative budget + pending exposure:
 Prompt version / char and word count / validated input roles and order:
 Rights provenance and content preflight; exact status/incident if rejected:
+Provider capability profile / readiness evidence / limitations (protocol 34):
+Protected visual attributes / actual compliant changes / user approval (protocol 33):
+Creative scene specification / translated provider execution packet / differences:
+Actual reference ID/version / attachment role / accurate matching description / current state:
+Hybrid routing only if escalated (protocol 35):
 
 ## Collaborative co-direction review (Collaborative Co-Director standard)
 For I12–I18 and subsequent take/assembly review I20–I22, present the relevant concrete scene plan and alternatives to the user. Explain recommendation, trade-offs and constructive critique (readability, force, pacing, facial acting, visual impact, continuity, feasibility, cost). Debate/revise until approved; note explicit delegation only if given. Preserve already approved unaffected canon and do not silently lock new creative decisions.

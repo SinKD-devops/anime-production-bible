@@ -1,11 +1,11 @@
 # Visual Bible
-Version: 0.3 | Owner: Art Direction | Status: DRAFT
+Version: 0.4 | Owner: Art Direction | Status: DRAFT
 
 Creative brief version:
 Visual direction approved by:
 Aspect ratio / resolution / frame-rate intent:
 References (authorized only):
-Directing benchmark: 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.4; M03/M04/M06 core; M10–M12 and M14 advanced creative direction.
+Directing benchmark: 09_ANIME_DIRECTING_AND_QUALITY_STANDARD.md v1.9; M03/M04/M06 core; M10–M12 and M14 advanced creative direction.
 
 ## Shared art anchor
 Approved lead character / representative anchor asset ID + version:
@@ -81,3 +81,10 @@ For each continuity-sensitive join: predecessor/next shot IDs, selected approved
 - [ ] Critical focal detail at delivery size; ensemble layering and environment before/after state checked if relevant.
 - [ ] Panel mappings readable and correspond to scene packets.
 - [ ] Director approved required assets before pilot generation.
+
+## Reference intelligence and fidelity record
+Use [protocol 33](33_VISUAL_FIDELITY_AND_REFERENCE_INTELLIGENCE.md) for existing authorized references or distinct original design.
+| Asset/version | Existing/new | Observed must-match identity | Unknown/occluded | Confirmed canon | Actual approved file and rights | State/variant | Decision |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+Visual properties protected / genuinely compliant changes / creative trade-offs / approval:
