@@ -1,10 +1,11 @@
 # Project Memory Index — blank private template
-Bible v1.2.0 | Fill only in the director’s private project | Never publish filled project memory.
+Bible v1.3.0 | Fill only in the director’s private project | Never publish filled project memory.
 
 Project / episode ID:
 Bible source/version/ref:
 Private storage location and supported persistence method:
-Current checkpoint / active revision:
+Current checkpoint / active revision / reserved purpose:
+Optional private deferred ideas inbox locator (unreviewed; never approved canon):
 Last update / current save status:
 Approved generation scope / latest quote / actual spend status (or none):
 
@@ -43,3 +44,6 @@ The index is a locator and compact status record; read the detailed active journ
 
 ## Retrieval procedure
 Use [protocol 36](../../bible/36_CHECKPOINT_MEMORY_AND_RECALL_PROTOCOL.md). The paths above identify blank templates; once populated in private project replace with actual file/ID/locator and active version. Never infer missing details or approval from the presence of a template. If storage is unavailable, export the records or provide complete Markdown and record the manual/session-only limitation. Reopen if missing or stale.
+
+## Scope discipline
+Use [protocol 37](../../bible/37_CHECKPOINT_SCOPE_DISCIPLINE.md) and optional [deferred ideas inbox](DEFERRED_IDEAS.md). One active checkpoint only. State ID/title/purpose, politely redirect future-stage detail and continue the current in-scope decision. Do not develop or approve future details early; when their owning I is reached, review any retained unreviewed notes. Discard when requested. Earlier material changes require explicit reopening and affected dependency checks.

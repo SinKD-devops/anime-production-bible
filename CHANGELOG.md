@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 — 2026-12-25
+
+- Added mandatory checkpoint scope discipline for I01–I23: state the active stage and reserved purpose, filter premature details, redirect gently to the correct owning checkpoint, and focus on the active in-scope decision.
+- Added a complete scope boundary map and a separate optional private deferred-ideas template (unreviewed, never approved canon; discard when requested).
+- Explicitly distinguish screenplay dialogue (I07), sound/voice treatment (I17), asset design (I09), choreography (I13), and later generation decisions. Earlier material revisions require explicit reopening, not overlapping active developments.
+- Updated bootstrap, master/directing standards, scope guidance, checkpoint memory protocol, index and all 23 journal templates. Existing 14 modules, 23 checkpoints, creative/financial gates and license unchanged.
+
 ## 1.2.0 — 2026-12-25
 
 - Added mandatory checkpoint memory and recall: separate detailed, versioned private Markdown records for I01–I23 and a project memory index.

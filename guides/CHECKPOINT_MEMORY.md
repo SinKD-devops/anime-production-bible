@@ -9,3 +9,5 @@ Before every downstream stage actually read active dependency records and resolv
 
 ## Privacy and safeguards
 All filled journals are private and user-specific; the repository provides blank templates only. No project files or media have to be published publicly. Use accessible artifact IDs/versions for full scripts or media; note any inaccessible content. Journal storage and status do not authorize generation/spending. This workflow reduces memory loss and inconsistency risk, but cannot guarantee perfect recall or cross-platform automatic persistence.
+
+Follow [checkpoint scope discipline](../bible/37_CHECKPOINT_SCOPE_DISCIPLINE.md) at every interaction. Keep future-stage ideas out of the active journal and discussion; optionally store minimal unreviewed hints in the separate private deferred inbox, or discard on request. Revisit only at the owning I. State the active checkpoint and continue its current purpose.

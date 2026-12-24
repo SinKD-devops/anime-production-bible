@@ -1,6 +1,6 @@
 # I04 — World and lore
-Blank checkpoint journal template | Gate G0–G1 | Bible v1.2.0
-Create the filled version in the director's private project only. Replace placeholders with actual evidence; never treat an empty template as a completed record. See the master index and protocol 36.
+Blank checkpoint journal template | Gate G0–G1 | Bible v1.3.0
+Create the filled version in the director's private project only. Replace placeholders with actual evidence; never treat an empty template as a completed record. See the master index and protocols 36–37. Keep this journal limited to the current checkpoint; do not develop or approve future-stage content.
 
 ## Record identity
 - Project / episode ID:
@@ -11,13 +11,19 @@ Create the filled version in the director's private project only. Replace placeh
 - Source conversation/decision references if available:
 - Required prior records: I01, I02, I03; add project-specific dependencies.
 
+## Scope guard (protocol 37)
+- Current checkpoint title / its reserved purpose / next in-scope decision:
+- Future-stage topics redirected (target checkpoint and optional private deferred item ID only; no development or approved canon):
+- Earlier material change? Explicitly reopened owning I or unchanged:
+- Confirm no unrelated future checkpoint decisions were developed or approved in this record:
+
 ## Recall and dependency check
 | Required prior checkpoint / artifact | Active revision and actual retrieval evidence | Relevant locked details | Conflict, missing item or status |
 |---|---|---|---|
 | | | | |
 
 ## Original intent and detailed conversation
-Record user request, material words/constraints, preferences, prior facts, questions, and consequential dialogue. Separate direct user statements, proposals, and verified observations; preserve exact material phrases and numbers, not conversational filler or hidden reasoning.
+Record the in-scope user request, material words/constraints, preferences, prior facts, questions, and consequential dialogue. Separate direct user statements, proposals, and verified observations; preserve exact material phrases and numbers, not conversational filler or hidden reasoning.
 
 ## Options, debate, feedback and decisions
 | Option / proposal | User feedback and changes | Trade-offs / rationale (actual or unspecified) | Decision: approved, rejected, combined, deferred or unresolved | Source |
